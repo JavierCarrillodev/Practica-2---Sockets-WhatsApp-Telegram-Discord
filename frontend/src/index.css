@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #5865F2; /* Discord Blurple */
+  --color-success: #23A559;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  box-sizing: border-box;
+}
+
+button, [role="button"] {
+  cursor: pointer;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Base Dark Theme (Default) */
+:root {
+  --color-secondary: #2B2D31;
+  --color-tertiary: #1E1F22;
+  --bg-main: #313338;
+  --bg-input: #383A40;
+  --color-text-main: #dbdee1;
+  --color-text-muted: #949ba4;
+  --bg-hover: rgba(255, 255, 255, 0.05);
+  --border-color: rgba(255, 255, 255, 0.08);
+}
+
+/* Light Theme overrides */
+:root.light {
+  --color-secondary: #F2F3F5;
+  --color-tertiary: #E3E5E8;
+  --bg-main: #FFFFFF;
+  --bg-input: #EBEDF0;
+  --color-text-main: #313338;
+  --color-text-muted: #5C5E66;
+  --bg-hover: rgba(0, 0, 0, 0.06);
+  --border-color: rgba(0, 0, 0, 0.08);
+}
